@@ -22,5 +22,7 @@ public class Telefone {
     private String ddd;
     @Column(name = "ddi", length = 2)
     private String ddi;
+    @Column(name = "usuario_id")
+    private Long usuario_id;
 
 }
